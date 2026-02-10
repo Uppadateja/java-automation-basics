@@ -2,8 +2,8 @@ package pages;
 
 public class LoginPage {
 
-	String validUsername;
-	String validPassword;
+	private String validUsername;
+	private String validPassword;
 	
 	//Constructor
 	public LoginPage(String username, String password) {
